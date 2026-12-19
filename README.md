@@ -25,7 +25,4 @@ Frontend intern assignment, Part 2. Built with React, JavaScript, Vite, Tailwind
 npm install
 npm run dev
 ```
-
-## AI note
-
-AI assistance was used to draft the initial React components, styling, fictional sample data and README.
+git add README.md
