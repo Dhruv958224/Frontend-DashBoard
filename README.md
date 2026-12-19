@@ -25,4 +25,3 @@ Frontend intern assignment, Part 2. Built with React, JavaScript, Vite, Tailwind
 npm install
 npm run dev
 ```
-git add README.md
